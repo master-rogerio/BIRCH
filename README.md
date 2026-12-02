@@ -15,7 +15,7 @@ Elec2 (bruta)          | sha256=c665d8b6b599f5e4b5de0f9b2e5f0da0621fa6313887b8a4
 Elec2 (Welford)        | sha256=6269dd431701ca55c016cd32edce61ecd9c1b65f6bbc47c1bd929e2b3f5d3b56 
 
 ## 4. Link do Vídeo:
-Link Vídeo: https://youtu.be/0_to01Q_XRU
+Link Vídeo: https://youtu.be/8xYugzeq62c
 
 ## 5. Roteiro: Como Reproduzir os Resultados
 
