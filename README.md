@@ -16,3 +16,45 @@ Elec2 (Welford)        | sha256=6269dd431701ca55c016cd32edce61ecd9c1b65f6bbc47c1
 
 ## Link do Vídeo:
 Link Vídeo: [https://youtu.be/0_to01Q_XRU]
+
+## Roteiro: Como Reproduzir os Resultados
+
+### 1. Pré-requisitos
+- Python 3.10 ou superior
+- Git (opcional, para clonar o repositório)
+
+### 2. Obter os Arquivos do Projeto
+#### 2a. Clonando o Repositório Git:
+  ```bash
+  git clone https://github.com/master-rogerio/BIRCH.git
+  cd BIRCH
+  ```
+
+#### 2b. Fazendo download manualmente (Sem usar Git):
+1. Acesse o resositório no GitHub: `https://github.com/master-rogerio/BIRCH`
+2. Clique no botão verdde `<>Code` e selecione Download ZIP.
+3. Extraia o arquivo `.ZIP` baixado em uma pasta de sua preferência (normalmente gerará a pasta `BIRCH-main`).
+4. Abra o terminal e acesse a pasta criada XXXX:
+  ```bash
+  cd caminho/para/BIRCH-main
+  ```
+
+### 3. Instalação das Dependências
+- Rencomenda-se o uso de um ambiente virtual (venv), mas é possível instala-las diretamente com:
+```bash
+pip install -r requirements.txt
+pip install jupyterlab
+```
+
+### 4. Execução do pipeline completo
+- Certifique-se de que o arquivo `facom_stream.py` e o notebook `TrabalhoFinal_BIRCH.ipynb` estejam na mesma pasta raiz e inicie o Jupyter
+```bash
+jupyter lab
+```
+1. No navegador abra o arquivo `TrabalhoFinal_BIRCH.ipynb`;
+2. No menu superior, clique em Kernel -> Restar Kernel and Run All Cells
+
+### 5. Saídas Esperadas
+- Ao final da execução (com semente fixa `RANDON_STATE = 42`), o notebook gerará:
+  * 3 arquivos CSV na pasta raiz com as métricas consolidadas dos experimentos.
+  * 4 figuras (`.png`) na pasta `figuras` correspondentes aos gráficos gerados.
